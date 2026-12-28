@@ -11,7 +11,7 @@
 </p>
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C101%20hrs%2011%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C104%20hrs%207%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -19,14 +19,14 @@
 🕑︎ Time Zone: Europe/London
 
 💬 Programming Languages: 
-Other                    19 hrs 54 mins      █████████░░░░░░░░░░░░░░░░   34.65 % 
-Markdown                 15 hrs 51 mins      ███████░░░░░░░░░░░░░░░░░░   27.60 % 
-Go                       7 hrs 54 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.76 % 
-Python                   4 hrs 32 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.89 % 
-TypeScript               3 hrs 8 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.45 % 
+Other                    21 hrs 34 mins      █████████░░░░░░░░░░░░░░░░   37.79 % 
+Markdown                 14 hrs 50 mins      ██████░░░░░░░░░░░░░░░░░░░   25.99 % 
+Go                       7 hrs 27 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.05 % 
+Python                   4 hrs 18 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.53 % 
+TypeScript               2 hrs 42 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.74 % 
 
 🔥 Editors: 
-Claude Code              57 hrs 22 mins      █████████████████████████   99.84 % 
+Claude Code              57 hrs 1 min        █████████████████████████   99.84 % 
 Zoom                     4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 % 
 Codex Vscode             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
 VS Code                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
@@ -35,31 +35,31 @@ VS Code                  0 secs              ░░░░░░░░░░░�
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 57 hrs 25 mins (99.92%)
+⏱ AI Coding Time: 57 hrs 3 mins (99.92%)
 
-✍️ 63,495 lines written by AI, 1 lines written by hand (100.0% AI-written)
+✍️ 63,152 lines written by AI, 1 lines written by hand (100.0% AI-written)
 
-🔤 154,253,918 Input Tokens, 18,116,285 Output Tokens
+🔤 149,662,618 Input Tokens, 17,476,007 Output Tokens
 
-💵 $1818.25 Estimated AI Cost This Week
+💵 $1763.32 Estimated AI Cost This Week
 
-🧠 514 AI Sessions, 1313 AI Prompts
+🧠 504 AI Sessions, 1289 AI Prompts
 
-Opus                     50,415 lines        ██████████████████░░░░░░░   73.81 % 
-Fable                    14,042 lines        █████░░░░░░░░░░░░░░░░░░░░   20.56 % 
-Sonnet                   3,322 lines         █░░░░░░░░░░░░░░░░░░░░░░░░   04.86 % 
-Claude                   330 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.48 % 
+Opus                     50,173 lines        ██████████████████░░░░░░░   73.72 % 
+Fable                    14,042 lines        █████░░░░░░░░░░░░░░░░░░░░   20.63 % 
+Sonnet                   3,322 lines         █░░░░░░░░░░░░░░░░░░░░░░░░   04.88 % 
+Claude                   328 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.48 % 
 Haiku                    188 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.28 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 4,473 characters per prompt
+📚 Verbose Prompter — average 4,405 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 27/12/2026 01:45:49 UTC
+ Last Updated on 28/12/2026 02:16:43 UTC
 <!--END_SECTION:waka-->
 
 ![](https://komarev.com/ghpvc/?username=echarrod)
